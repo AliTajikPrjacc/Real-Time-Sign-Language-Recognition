@@ -12,9 +12,9 @@ DIGIT_THRESHOLD = 0.90
 SMOOTHING_FRAMES = 12
 
 #paths
-ROOT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-MODELS_DIR = os.path.join(ROOT_DIR, "models")
-LABELS_DIR = os.path.join(ROOT_DIR, "lables")
+ROOT_DIR = os.path.dirname(os.path.abspath(__file__))
+MODELS_DIR = ROOT_DIR
+LABELS_DIR = ROOT_DIR
 
 ALPHABET_MODEL_PATH = os.path.join(MODELS_DIR, "asl_alphabets_model.h5")
 DIGIT_MODEL_PATH    = os.path.join(MODELS_DIR, "asl_digits_model.h5")

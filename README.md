@@ -37,20 +37,17 @@ ASL Digits (0–9)
 Note: MediaPipe is used only for hand detection, while CNN models handle sign classification.
 
 ## Project Structure
-ASL/
-├── interface/
-│   └── interface.py
-├── models/
-│   ├── asl_alphabets_model.h5
-│   └── asl_digits_model.h5
-├── lables/
-│   ├── alphabet_labels.json
-│   └── digits_labels.json
-├── training/
-│   ├── train_alphabets.py
-│   └── train_digits.py
-└── datasets/
-    └── README.txt   # Dataset information only
+```
+Real-Time-Sign-Language-Recognition/
+├── interface.py
+├── train_alphabets.py
+├── train_digits.py
+├── asl_alphabets_model.h5
+├── asl_digits_model.h5
+├── alphabet_labels.json
+├── digits_labels.json
+└── requirements.txt
+```
 
 ## Dataset Information
 - ASL Alphabet Dataset
@@ -64,9 +61,9 @@ Note: Full datasets are not included in this repository due to size constraints.
 
 ## How to Run the Project
 - Install Dependencies
-  pip install tensorflow opencv-python mediapipe numpy
+  pip install -r requirements.txt
 - Run the Interface
-  python ASL/interface/interface.py
+  python interface.py
 - Usage
   Show your hand clearly in front of the webcam
   Keep the hand steady for better predictions
