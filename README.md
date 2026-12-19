@@ -81,4 +81,19 @@ Note: Full datasets are not included in this repository due to size constraints.
 - Support for Pakistani Sign Language (PSL)
 - Mobile application deployment
 
-"# Real-Time-Sign-Language-Recognition" 
+ 
+
+
+## Implementation highlights
+- Separate CNN classifiers for alphabets (A–Z) and digits (0–9), 64×64 input
+- MediaPipe Hands detects and crops the hand region before classification
+- **12-frame prediction smoothing** with a confidence threshold, so the displayed letter stays stable instead of flickering frame to frame
+- Runs on CPU with a standard webcam — no GPU required
+
+## Results
+No headline accuracy is quoted yet; a verified metrics table from a clean re-run is planned.
+
+---
+
+**Author:** Ali Usman Tajik — software engineer (full-stack, AI/ML, DevSecOps), Mardan, Pakistan.  
+**Contact:** aliktajik@gmail.com · [LinkedIn](https://www.linkedin.com/in/ali-tajik-b6a3ba3aa) · [GitHub](https://github.com/AliTajikPrjacc)
