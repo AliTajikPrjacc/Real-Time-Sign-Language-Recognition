@@ -1,5 +1,7 @@
 # Real-Time Sign Language Recognition System
 
+[![CI](https://github.com/AliTajikPrjacc/Real-Time-Sign-Language-Recognition/actions/workflows/ci.yml/badge.svg)](https://github.com/AliTajikPrjacc/Real-Time-Sign-Language-Recognition/actions/workflows/ci.yml)
+
 ## Overview
 This project implements a real-time American Sign Language (ASL) recognition system using deep learning and computer vision.
 The system recognizes ASL alphabets (A–Z) and digits (0–9) from a live webcam feed.
@@ -60,10 +62,12 @@ Contains labeled hand sign images for digits 0–9
 Note: Full datasets are not included in this repository due to size constraints.
 
 ## How to Run the Project
-- Install Dependencies
-  pip install -r requirements.txt
-- Run the Interface
-  python interface.py
+```bash
+git clone https://github.com/AliTajikPrjacc/Real-Time-Sign-Language-Recognition.git
+cd Real-Time-Sign-Language-Recognition
+pip install -r requirements.txt
+python interface.py
+```
 - Usage
   Show your hand clearly in front of the webcam
   Keep the hand steady for better predictions
